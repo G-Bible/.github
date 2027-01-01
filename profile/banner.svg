@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="184" viewBox="0 0 960 184" role="img" aria-labelledby="title">
+  <title id="title">G-Bible · AL-1S Android Automation</title>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".3">
+      <stop stop-color="#0b152c"/>
+      <stop offset="1" stop-color="#123760"/>
+    </linearGradient>
+    <linearGradient id="page" x2=".2" y2="1">
+      <stop stop-color="#a2fff1"/>
+      <stop offset="1" stop-color="#41bfff"/>
+    </linearGradient>
+    <linearGradient id="screen" x2="1" y2=".4">
+      <stop stop-color="#185082"/>
+      <stop offset="1" stop-color="#156d91"/>
+    </linearGradient>
+    <pattern id="grid" width="64" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 0 64 32M0 32 64 0" stroke="#89c9ff" stroke-opacity=".11" fill="none"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop offset=".44" stop-color="white" stop-opacity="0"/>
+      <stop offset=".74" stop-color="white"/>
+    </linearGradient>
+    <mask id="right"><rect width="960" height="184" fill="url(#fade)"/></mask>
+    <clipPath id="frame"><rect width="960" height="184" rx="16"/></clipPath>
+    <path id="device" d="M-107 15 -17 -30 Q-6 -35 5 -30 L59 -3 Q71 3 59 9 L-31 54 Q-42 59 -53 54 L-107 27 Q-119 21 -107 15Z"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="184" fill="url(#night)"/>
+    <rect width="960" height="184" fill="url(#grid)" mask="url(#right)"/>
+    <g fill="none" stroke="#4ec7ff" stroke-width="1.5">
+      <path d="M474 104 544 69H605L685 109M605 184 669 152H721M720 43 646 6H604M840 85 899 55H960M826 114 888 145H925L960 163" opacity=".6"/>
+      <path d="M535 141 599 109H641L707 76M786 35 835 10H893M815 128 883 162H911L955 184" opacity=".28"/>
+      <g fill="#103457" stroke="#7be7ff" stroke-width="2">
+        <circle cx="544" cy="69" r="4"/><circle cx="669" cy="152" r="4"/>
+        <circle cx="899" cy="55" r="4"/><circle cx="925" cy="145" r="4"/>
+      </g>
+    </g>
+    <g transform="translate(786 51)" stroke-linejoin="round">
+      <use href="#device" y="52" fill="#11294e" stroke="#418ad2" stroke-width="2"/>
+      <use href="#device" y="29" fill="#164570" stroke="#63bfff" stroke-width="2"/>
+      <path d="M-112 21V32Q-112 35 -107 38L-53 65Q-42 70 -31 65L59 20Q65 17 65 14V3" fill="#1686ad" stroke="#73deff" stroke-width="2"/>
+      <use href="#device" fill="url(#screen)" stroke="#8fffea" stroke-width="2.5"/>
+      <path d="M4 -20 27 -8M-77 27 -60 36" stroke="#9bf9ff" stroke-width="3.5" stroke-linecap="round"/>
+      <ellipse cx="-24" cy="12" rx="32" ry="16" fill="#89ffea"/>
+      <path d="M-31 4 -40 20 -10 15Z" fill="#115782"/>
+    </g>
+    <g transform="translate(55 46)">
+      <path fill="none" stroke="#4db9ff" stroke-width="4" stroke-linecap="round" d="M0 22V79Q28 73 53 86Q78 73 106 79V22"/>
+      <path fill="url(#page)" d="M8 10Q30 5 50 16V76Q30 65 8 69ZM56 16Q76 5 98 10V69Q76 65 56 76Z"/>
+      <g fill="#102649">
+        <path d="M25 28H33V36H41V44H33V52H25V44H17V36H25Z"/>
+        <circle cx="77" cy="30" r="4"/><circle cx="77" cy="50" r="4"/>
+        <circle cx="67" cy="40" r="4"/><circle cx="87" cy="40" r="4"/>
+      </g>
+    </g>
+    <text x="194" y="102" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="700" font-size="66" letter-spacing="-2" fill="#f3f8ff">G-Bible</text>
+    <text x="198" y="135" font-family="Consolas, Liberation Mono, monospace" font-size="16" font-weight="bold" letter-spacing="2" fill="#85e8ff">AL-1S / ANDROID AUTOMATION</text>
+  </g>
+</svg>
